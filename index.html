@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101716">
+  <meta name="description" content="공개 포트폴리오를 근거로 브랜드 협업 문의에 답하는 FAQ 시연">
+  <title>Yubin Kim · Brand FAQ</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;color:#eaf0e9;background:#101716;font-size:16px}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 80% -15%,#294034 0,transparent 52%),#101716}button,input{font:inherit}button{cursor:pointer}.wrap{max-width:1050px;margin:auto;padding:30px 24px 70px}.top{display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #34443b;padding-bottom:22px}.brand{letter-spacing:.16em;font-size:.78rem;font-weight:800;color:#c6daae}.top a{font-size:.9rem;color:#c5d8c9;text-decoration:none}.top a:hover{text-decoration:underline}.hero{padding:62px 0 37px;max-width:740px}.kicker{font-size:.86rem;letter-spacing:.12em;color:#b9d28d;font-weight:700;text-transform:uppercase}.hero h1{font-size:clamp(2.4rem,6vw,4.8rem);letter-spacing:-.07em;line-height:1.1;margin:18px 0 20px}.hero p,.intro{line-height:1.7;color:#afc0b4}.hero p{font-size:1.09rem;max-width:650px}.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,.8fr);gap:20px}.panel{background:#1a2520;border:1px solid #34463b;border-radius:20px}.chat{padding:24px;min-height:525px;display:flex;flex-direction:column}.chat h2,.side h2{font-size:1.05rem;margin:0 0 8px;letter-spacing:-.02em}.intro{font-size:.9rem;margin:0}.questions{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.sample{border:1px solid #4b6252;background:#26362b;color:#e3ebde;border-radius:99px;padding:8px 13px;font-size:.88rem;text-align:left}.sample:hover,.sample:focus-visible{background:#334937;border-color:#a9c781}.conversation{flex:1;display:flex;flex-direction:column;gap:18px;padding:13px 0 20px}.bubble{max-width:92%;border-radius:15px;padding:14px 17px;line-height:1.65}.bubble.user{align-self:flex-end;background:#b8d691;color:#172018}.bubble.agent{align-self:flex-start;background:#25372d;border:1px solid #425746;color:#e7f0e4}.answer-title{display:block;font-weight:700;margin-bottom:6px}.source{display:inline-block;margin-top:10px;font-size:.84rem;color:#bde3aa;text-underline-offset:3px}.caption{display:block;color:#a8bea7;font-size:.84rem;margin-top:8px}.form{display:flex;gap:9px;border-top:1px solid #34463b;padding-top:18px}.form input{min-width:0;flex:1;height:50px;padding:0 15px;background:#101b16;border:1px solid #486050;border-radius:11px;color:#f0f7ed;outline:none}.form input:focus{border-color:#b6d78e;box-shadow:0 0 0 3px #b6d78e22}.form button{background:#b8d691;color:#19231b;border:0;border-radius:11px;font-weight:800;padding:0 20px}.form button:hover{background:#d2e9b3}.side{padding:24px;height:fit-content}.side p{color:#acbeb0;line-height:1.6;font-size:.91rem}.side ul{padding-left:20px;color:#d8e6d5;line-height:1.75;font-size:.9rem}.divider{height:1px;background:#364a3c;margin:22px 0}.side a{color:#c7e49f;text-underline-offset:3px}.label{font-size:.76rem;color:#b9d28d;letter-spacing:.11em;font-weight:800}.footer{border-top:1px solid #34443b;margin-top:35px;padding-top:22px;color:#8fa397;font-size:.83rem;line-height:1.65}.badge{display:inline-block;padding:6px 10px;border:1px solid #4a664b;border-radius:7px;color:#c3daa4;font-size:.76rem;font-weight:700;margin-bottom:16px}@media(max-width:780px){.wrap{padding:22px 16px 55px}.hero{padding:45px 0 28px}.layout{grid-template-columns:1fr}.chat{min-height:500px;padding:18px}.side{padding:20px}.form button{padding:0 15px}}@media(max-width:430px){.top{align-items:flex-start}.top a{max-width:120px;text-align:right}.hero h1{font-size:2.5rem}.bubble{max-width:98%}}
+  </style>
+</head>
+<body>
+<main class="wrap">
+  <header class="top"><span class="brand">YUBIN KIM / BRAND FAQ</span><a href="https://www.yubinkim.art/" target="_blank" rel="noopener noreferrer">공개 포트폴리오 보기</a></header>
+  <section class="hero"><div class="kicker">Final project · FAQ assistant</div><h1>협업 문의를<br>더 빠르게, 더 정확하게.</h1><p>브랜드 담당자의 반복 질문에 공개 포트폴리오를 근거로 답하는 작은 FAQ입니다. 아래 질문을 눌러 시연하거나 직접 입력해 보세요.</p></section>
+  <div class="layout">
+    <section class="panel chat" aria-labelledby="chat-title"><div><span class="badge">공개 자료 기반 시연</span><h2 id="chat-title">질문해 보세요</h2><p class="intro">답변에는 출처를 함께 표시합니다. 자료에 없는 조건은 임의로 정하지 않습니다.</p></div>
+      <div class="questions" id="examples"></div>
+      <div class="conversation" id="conversation" role="log" aria-live="polite" aria-relevant="additions"><div class="bubble agent"><span class="answer-title">안녕하세요.</span>작품 유형, 광고 영상 사례, 음악 제작 등 공개 포트폴리오에서 확인할 수 있는 내용을 물어보세요.</div></div>
+      <form class="form" id="ask-form"><input id="question" aria-label="협업 관련 질문" placeholder="예: 광고 영상 제작 사례가 있나요?" autocomplete="off" maxlength="180" required><button type="submit">질문하기</button></form>
+    </section>
+    <aside class="panel side"><span class="label">THE PROBLEM</span><h2>같은 소개를 매번 다시 쓰는 일</h2><p>작품 종류와 제작 경험처럼 반복되는 질문은 공개 자료로 먼저 답하고, 사람이 판단해야 하는 제안만 남깁니다.</p><div class="divider"></div><span class="label">HOW IT WORKS</span><ul><li>질문에서 주제를 찾습니다.</li><li>검증된 FAQ 답변을 선택합니다.</li><li>포트폴리오 출처를 함께 보여줍니다.</li><li>확정 자료가 없으면 판단을 보류합니다.</li></ul><div class="divider"></div><span class="label">NEXT STEP</span><p>실제 문의에서 자주 등장한 질문을 모으고, 승인된 답변만 추가합니다. 견적·일정·계약은 개별 확인합니다.</p><a href="https://www.yubinkim.art/" target="_blank" rel="noopener noreferrer">근거 자료: Yubin Kim 포트폴리오</a></aside>
+  </div>
+  <footer class="footer">이 시연판은 공개 포트폴리오의 내용을 참고합니다. 질문과 대화 내용은 서버로 전송하지 않으며 브라우저 안에서만 처리됩니다. 정해진 질문·답변을 찾는 규칙 기반 첫 버전입니다.</footer>
+</main>
+<script>
+(()=>{
+  'use strict';
+  const SOURCE='https://www.yubinkim.art/';
+  const faq=[
+    {id:'work',title:'어떤 분야의 협업을 하나요?',question:'어떤 분야의 협업을 하나요?',answer:'공개 포트폴리오에는 영상·미디어 아트·방송 분야의 협업과 크리에이티브 디렉션에 열려 있다고 소개되어 있습니다. 구체적인 제안은 포트폴리오의 연락 안내를 통해 확인해 주세요.',patterns:[/협업.*(분야|가능|무엇|어떤)/,/무슨.*(작업|일)/,/어떤.*(영상|분야|협업)/,/크리에이티브.*디렉션/,/미디어.*아트/,/collab.*(type|work)/i]},
+    {id:'commercial',title:'브랜드 광고 영상 사례가 있나요?',question:'광고 영상 제작 사례가 있나요?',answer:'네. 포트폴리오에는 메디힐 마스크팩 용기를 소개하는 30초 광고 영상 ‘Your Hands are Precious’가 Commercial Film 사례로 올라와 있습니다.',patterns:[/광고.*(사례|작품|영상|만든|제작|경험)/,/브랜드.*(영상|광고|사례)/,/메디힐/,/commercial|advertis/i]},
+    {id:'formats',title:'어떤 형식의 작품이 있나요?',question:'뮤직비디오나 단편도 만드나요?',answer:'포트폴리오에는 단편영화, 뮤직비디오, 광고 영상 작품이 소개되어 있습니다. 작업 범위는 각 작품을 보며 확인할 수 있습니다.',patterns:[/뮤직.*비디오/,/단편.*(영화|영상)/,/작품.*(형식|종류)/,/무슨.*(형식|포맷)/,/music\s*video|short\s*film/i]},
+    {id:'music',title:'음악도 직접 제작하나요?',question:'영상 음악도 직접 만드나요?',answer:'포트폴리오에는 오리지널 작곡 음악이 소개되어 있고, Spotify·YouTube Music·Apple Music에서 감상할 수 있다고 안내되어 있습니다. 새 프로젝트의 음악 제작 범위는 별도 확인이 필요합니다.',patterns:[/음악.*(제작|직접|작곡|만들)/,/작곡|사운드트랙|ost/i,/music.*(compose|original)/i]},
+    {id:'portfolio',title:'대표 작품은 어디서 보나요?',question:'대표 작품을 볼 수 있나요?',answer:'공개 포트폴리오의 Film 섹션에서 ‘THREAD’, ‘Dream Land’, ‘Just a Cup of Coffee’ 등의 작품을 확인할 수 있습니다.',patterns:[/포트폴리오|작품.*(볼|보여|대표)|대표.*작품|영화제|수상|thread|dream\s*land/i]},
+    {id:'contact',title:'협업 제안은 어디로 보내나요?',question:'협업 제안은 어디로 보내나요?',answer:'공개 포트폴리오의 Contact 섹션에서 현재 안내된 문의 방법을 확인할 수 있습니다.',patterns:[/연락|문의.*(어디|방법|보내)|제안.*(어디|방법|보내)|contact|email|이메일/i]}
+  ];
+  const sensitive=/견적|비용|가격|단가|예산|페이|얼마|계약|저작권|사용권|라이선스|광고코드|광고\s*집행|납기|일정|마감|언제까지|수정\s*횟수|기간|지급|결제|보장|단독|독점/i;
+  const $=id=>document.getElementById(id),log=$('conversation');
+  const append=(kind,title,body,source)=>{const card=document.createElement('div');card.className='bubble '+kind;if(title){const strong=document.createElement('span');strong.className='answer-title';strong.textContent=title;card.append(strong)}card.append(document.createTextNode(body));if(source){const a=document.createElement('a');a.className='source';a.href=SOURCE;a.target='_blank';a.rel='noopener noreferrer';a.textContent='근거: 공개 포트폴리오';card.append(a)}log.append(card);card.scrollIntoView({behavior:'smooth',block:'nearest'})};
+  function answer(input){const q=input.trim().replace(/\s+/g,' ');if(!q)return;append('user','',q,false);if(sensitive.test(q)){append('agent','확인된 자료가 없어요','공개 포트폴리오에는 이 조건이 확정되어 있지 않습니다. 프로젝트 목적과 필요한 범위를 정리해 포트폴리오의 Contact 안내로 직접 문의해 주세요.',false);return}const match=faq.find(item=>item.patterns.some(p=>p.test(q)));if(match){append('agent',match.title,match.answer,true)}else{append('agent','자료에서 답을 찾지 못했어요','현재 등록된 공개 FAQ에는 해당 내용이 없습니다. 포트폴리오를 확인하거나 구체적인 제안 내용을 전달해 주세요.',false)}}
+  $('ask-form').addEventListener('submit',e=>{e.preventDefault();const input=$('question');answer(input.value);input.value='';input.focus()});
+  for(const item of faq.slice(0,5)){const button=document.createElement('button');button.className='sample';button.type='button';button.textContent=item.question;button.onclick=()=>answer(item.question);$('examples').append(button)}
+})();
+</script>
+</body>
+</html>
